@@ -14,11 +14,11 @@
 ** [Primary Key Columns]
 ** [Foreign Key Columns]
 * [Constraints]
-** [Primary Keys]
-** [Foreign Keys]
+  * [Primary Keys]
+  * [Foreign Keys]
 * [Components]
-** [Tables|Component Tables]
-** [Columns|Component Columns]
+  * [Tables|Component Tables]
+  * [Columns|Component Columns]
 * [Relationships]
 
 ##### Example
