@@ -113,4 +113,4 @@ This is the resulting database schema after conventions are applied
 [image:Tables.png]
 
 ##### Summary
-You can see the [Documentation] page in order to get more detail about the full set of naming conventions and their options.
+You can see the [Documentation](https://github.com/HomeroThompson/firehawk/wiki/Index) page in order to get more detail about the full set of naming conventions and their options.
