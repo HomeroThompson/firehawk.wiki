@@ -5,7 +5,7 @@
 * [Installing Firehawk.MsSql Extension](https://github.com/HomeroThompson/firehawk/wiki/Install-Firehawk.MsSql-Extension)
 
 ##### Getting Started
-* [Configuration]
+* [Configuration](https://github.com/HomeroThompson/firehawk/wiki/Configuration)
 
 ##### Naming conventions
 * [Schemas]
