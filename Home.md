@@ -48,9 +48,9 @@ Next, a list of conceptual database objects whose names can be generated through
 * Primary Key constraints*
 * Foreign Key constraints
 
-_*This feature is available only through the Firehawk.MsSql extension package. See the [Installing Firehawk.MsSql Extension | Installing Firehawk.MsSql Extension] page to get more detail about this package._ 
+_*This feature is available only through the Firehawk.MsSql extension package. See the [Installing Firehawk.MsSql Extension](https://github.com/HomeroThompson/firehawk/wiki/Install-Firehawk.MsSql-Extension) page to get more detail about this package._ 
 
-You can read more about naming conventions on the [documentation|Documentation] page or on [this example|Example].
+You can read more about naming conventions on the [documentation](https://github.com/HomeroThompson/firehawk/wiki/Index) page or on [this example](https://github.com/HomeroThompson/firehawk/wiki/Example).
 
 ##### Using Firehawk
 
@@ -119,4 +119,4 @@ As you can see, adding or changing a naming convention is as easy as adding a li
 
 ##### Ready to Start
 
-Please, read the [Documentation] to get more detail about the full set of features that Firehawk offers.
+Please, read the [Documentation](https://github.com/HomeroThompson/firehawk/wiki/Index) to get more detail about the full set of features that Firehawk offers.
