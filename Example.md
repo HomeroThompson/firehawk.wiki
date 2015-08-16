@@ -4,7 +4,7 @@ The aim of this example is to show you how to configure Firehawk from scratch.
 
 ##### The Model
 The model is the one shown in the following class diagram:
-[image:TheModel.png]
+![The Model](http://i60.tinypic.com/23udahc.png)
 
 ##### The Mapping Files
 In this case we've two mapping classes, one for the _base entity_ class and one for the _product entity_. The last one is introduced in order to map the many-to-many relationship between the _Product_ and _Category_ entities.
@@ -65,7 +65,7 @@ In the following code we configure NHibernate, then Firehawk and last we export 
     
 ##### The First Result
 Until now, the example doesn’t add any naming convention and the database schema looks like the one shown in following picture:
-[image:Tables2.png]
+![Database](http://i60.tinypic.com/33mnz1g.png)
 
 ##### The Naming Conventions
 Next let’s add the following naming conventions:
@@ -110,7 +110,7 @@ Let’s see a brief description about the code shown above:
 
 ##### The Final Result
 This is the resulting database schema after conventions are applied
-[image:Tables.png]
+![Database Final](http://i62.tinypic.com/54f6ag.png)
 
 ##### Summary
 You can see the [Documentation](https://github.com/HomeroThompson/firehawk/wiki/Index) page in order to get more detail about the full set of naming conventions and their options.
