@@ -2,7 +2,7 @@
 
 ##### How to Install
 * [Installing Firehawk](https://github.com/HomeroThompson/firehawk/wiki/Install)
-* [Installing Firehawk.MsSql Extension](https://github.com/HomeroThompson/firehawk/wiki/Install)
+* [Installing Firehawk.MsSql Extension](https://github.com/HomeroThompson/firehawk/wiki/Install-Firehawk.MsSql-Extension)
 
 ##### Getting Started
 * [Configuration]
