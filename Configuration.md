@@ -1,4 +1,4 @@
-### Configuration
+## Configuration
 
 Firehawk configuration consists of three main sections
 * Entities
