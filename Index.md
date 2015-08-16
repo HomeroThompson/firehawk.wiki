@@ -8,7 +8,7 @@
 * [Configuration](https://github.com/HomeroThompson/firehawk/wiki/Configuration)
 
 ##### Naming conventions
-* [Schemas]
+* [Schemas](https://github.com/HomeroThompson/firehawk/wiki/Schemas)
 * [Tables]
 * [Columns]
 ** [Primary Key Columns]
