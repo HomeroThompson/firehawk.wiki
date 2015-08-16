@@ -9,17 +9,17 @@
 
 ##### Naming conventions
 * [Schemas](https://github.com/HomeroThompson/firehawk/wiki/Schemas)
-* [Tables]
-* [Columns]
-** [Primary Key Columns]
-** [Foreign Key Columns]
-* [Constraints]
-  * [Primary Keys]
-  * [Foreign Keys]
-* [Components]
-  * [Tables|Component Tables]
-  * [Columns|Component Columns]
-* [Relationships]
+* [Tables](https://github.com/HomeroThompson/firehawk/wiki/Tables)
+* [Columns](https://github.com/HomeroThompson/firehawk/wiki/Columns)
+** [Primary Key Columns](https://github.com/HomeroThompson/firehawk/wiki/Primary-Key-Columns)
+** [Foreign Key Columns](https://github.com/HomeroThompson/firehawk/wiki/Foreign-Key-Columns)
+* [Constraints](https://github.com/HomeroThompson/firehawk/wiki/Constraints)
+  * [Primary Keys](https://github.com/HomeroThompson/firehawk/wiki/Primary-Keys)
+  * [Foreign Keys](https://github.com/HomeroThompson/firehawk/wiki/Foreign-Keys)
+* [Components](https://github.com/HomeroThompson/firehawk/wiki/Components)
+  * [Tables](https://github.com/HomeroThompson/firehawk/wiki/Component-Tables)
+  * [Columns](https://github.com/HomeroThompson/firehawk/wiki/Component-Columns)
+* [Relationships](https://github.com/HomeroThompson/firehawk/wiki/Relationships)
 
 ##### Example
-* [Example]
+* [Example](https://github.com/HomeroThompson/firehawk/wiki/Example)
