@@ -48,7 +48,7 @@ The primary key name consists on the PK prefix appended to the table name.
     .ConfigureNamingConventions()
       .UseConventionForPrimaryKeyNames(PrimaryKeyNamingConvention.PK_TableName)
     .EndConfig()
-}}
+
 Result:
 On the Customer table, Firehawk will generate a primary key whose name is like:
 
